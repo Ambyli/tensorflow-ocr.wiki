@@ -11,5 +11,6 @@ To do:
 * ...
 2. Figure out how to embed Python in C code
 3. Transfer flow of control from kd.c to a Python test file and print out the data
+4. Email Paul Linton back about TensorFlow install
 
 Completed:
