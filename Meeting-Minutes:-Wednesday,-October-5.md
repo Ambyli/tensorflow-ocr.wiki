@@ -1,0 +1,1 @@
+We met before class on that friday for two hours to practice our speech before actually presenting in front of the class. We focused on our projection and choice of words that would be provided. Also we challenged each other with some questions regarding what we will speak about individually.
