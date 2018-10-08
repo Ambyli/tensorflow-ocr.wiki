@@ -4,7 +4,7 @@ To do:
 * Begin creating the model
 
 1. Set up a time to meet with Dr. Finkel (Monday, Oct 15)
-<Questions:>
+* Questions:
 * How to separate periods from lower case i
 * ...
 * ...
