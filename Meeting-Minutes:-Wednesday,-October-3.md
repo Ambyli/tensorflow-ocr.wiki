@@ -1,0 +1,1 @@
+We met for an hour, at the maps library, to work on our powerpoint at 2pm to develop on our presentation a little more. It being based on our architecture assignment. We also practiced our presentation and had it peer reviewed by some friends.
