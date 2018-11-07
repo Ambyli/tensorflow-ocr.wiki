@@ -12,3 +12,5 @@ ToDo:
 5. Compile the model
 6. Train the model
 7. Make predictions
+
+https://www.tensorflow.org/tutorials/keras/basic_classification
